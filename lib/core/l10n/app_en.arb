@@ -1,0 +1,151 @@
+{
+  "@@locale": "en",
+  "appTitle": "Circle Fashion",
+  "splashTagline": "Wear it, love it, pass it on",
+  "shopTagline": "Shop sustainable. Donate what you no longer wear.",
+  "navShop": "Shop",
+  "navCart": "Cart",
+  "navDonate": "Donate",
+  "navActivity": "Activity",
+  "categoryAll": "All",
+  "categoryCoats": "Coats & Jackets",
+  "categoryDresses": "Dresses & Jumpsuits",
+  "categoryTops": "Shirts & Tops",
+  "categoryBottoms": "Pants & Skirts",
+  "categorySuits": "Blazers & Suits",
+  "sizeLabel": "Size",
+  "addToCart": "Add to cart",
+  "productDetails": "Product details",
+  "chooseSizeFirst": "Please choose a size first",
+  "addedToCart": "{name} ({size}) added to your cart",
+  "@addedToCart": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "decrease": "Decrease",
+  "increase": "Increase",
+  "remove": "Remove",
+  "cartTitle": "My Cart",
+  "cartEmptyTitle": "Your cart is empty",
+  "cartEmptyMessage": "Pieces you add from the shop will show up here.",
+  "startShopping": "Start shopping",
+  "couponHint": "Coupon code",
+  "apply": "Apply",
+  "couponApplied": "Coupon applied: 10% off",
+  "couponInvalid": "This coupon code is not valid",
+  "subtotal": "Subtotal",
+  "discountWithCode": "Discount ({code})",
+  "@discountWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "shipping": "Shipping",
+  "free": "Free",
+  "total": "Total",
+  "placeOrder": "Place order",
+  "placeOrderTitle": "Place order?",
+  "placeOrderMessage": "Your total is {total}. Payment is on delivery.",
+  "@placeOrderMessage": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "orderPlaced": "Thank you! Your order has been placed",
+  "sizeAndPrice": "Size {size}  •  {price}",
+  "@sizeAndPrice": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "donateTitle": "Donate Clothes",
+  "donateIntro": "Give your clothes a second life. Fill in the form and our team will arrange the pickup.",
+  "donorName": "Donor name",
+  "donorNameError": "Please enter your name",
+  "phoneNumber": "Phone number",
+  "phoneError": "Please enter a valid phone number",
+  "clothingType": "Clothing type",
+  "clothingTypeError": "Please choose a clothing type",
+  "condition": "Condition",
+  "conditionError": "Please choose the condition",
+  "piecesCount": "Number of pieces",
+  "piecesError": "Enter a number from 1 to 100",
+  "notesOptional": "Notes (optional)",
+  "submitDonation": "Submit donation",
+  "donationThanks": "Thank you! We will contact you to pick up your clothes",
+  "typeShirts": "Shirts",
+  "typePants": "Pants",
+  "typeJackets": "Jackets",
+  "typeDresses": "Dresses",
+  "typeCoats": "Coats",
+  "typeBlazers": "Blazers",
+  "typeSkirts": "Skirts",
+  "typeJumpsuits": "Jumpsuits",
+  "conditionNew": "New",
+  "conditionGentlyUsed": "Gently used",
+  "conditionUsed": "Used",
+  "activityTitle": "My Activity",
+  "ordersTab": "Orders",
+  "donationsTab": "Donations",
+  "ordersPlaced": "Orders placed",
+  "piecesDonated": "Pieces donated",
+  "noOrdersTitle": "No orders yet",
+  "noOrdersMessage": "Orders you place will be listed here.",
+  "noDonationsTitle": "No donations yet",
+  "noDonationsMessage": "Clothes you donate will be listed here.",
+  "impactTitle": "Your impact",
+  "impactEmpty": "Donate clothes to see how much waste you save",
+  "impactKg": "{kg} kg",
+  "@impactKg": {
+    "placeholders": {
+      "kg": {
+        "type": "String"
+      }
+    }
+  },
+  "impactMessage": "of clothes kept out of landfills",
+  "orderNumber": "Order #{number}",
+  "@orderNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingPickup": "Pending pickup",
+  "languageTitle": "Language",
+  "languageSystem": "Phone language",
+  "itemsCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "donateBannerTitle": "Clothes you no longer wear?",
+  "donateBannerBody": "Give them a second life. We'll pick them up.",
+  "donateBannerButton": "Donate now",
+  "categoryFavorites": "Favorites",
+  "addFavorite": "Add to favorites",
+  "removeFavorite": "Remove from favorites",
+  "noFavoritesTitle": "No favorites yet",
+  "noFavoritesBody": "Tap the heart on any piece to save it here."
+}
